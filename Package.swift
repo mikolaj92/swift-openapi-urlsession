@@ -17,6 +17,8 @@ import PackageDescription
 
 // General Swift-settings for all targets.
 var swiftSettings: [SwiftSetting] = [
+    // Keep the existing source compatible with Swift 6 toolchains without enabling Swift 6 language-mode diagnostics.
+    .swiftLanguageMode(.v5),
     // https://github.com/apple/swift-evolution/blob/main/proposals/0335-existential-any.md
     // Require `any` for existential types.
     .enableUpcomingFeature("ExistentialAny")
